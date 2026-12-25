@@ -1,0 +1,30 @@
+using System;
+
+#if UNITY_EDITOR
+using UnityEditor;
+using UnityEditor.XR.OpenXR.Features;
+#endif
+
+namespace SoraTools.PicoOpenXRPreview
+{
+#if UNITY_EDITOR
+    [OpenXRFeature(
+        UiName = "PICO 4 Streaming Controller Profile",
+        Desc = "Enables the native PICO 4 interaction profile for Windows editor streaming.",
+        Company = "SoraTools",
+        Version = "1.0.0",
+        BuildTargetGroups = new[] { BuildTargetGroup.Standalone },
+        OpenxrExtensionStrings = PicoStreamingControllerProfileBase.ExtensionString,
+        Category = FeatureCategory.Interaction,
+        FeatureId = FeatureId)]
+#endif
+    public sealed class Pico4StreamingControllerProfile : PicoStreamingControllerProfileBase
+    {
+        public const string FeatureId = "com.soratools.openxr.feature.input.pico4.streaming";
+
+        protected override Type ControllerType => typeof(Pico4StreamingController);
+        protected override string DeviceLocalizedName => "PICO4 Touch Controller OpenXR";
+        protected override string ActionMapName => "PICO4StreamingController";
+        protected override string InteractionProfile => "/interaction_profiles/bytedance/pico4_controller";
+    }
+}

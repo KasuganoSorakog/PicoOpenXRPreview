@@ -1,0 +1,30 @@
+{
+  "name": "com.sora.picoopenxrpreview",
+  "version": "1.0.0",
+  "displayName": "PICO OpenXR Preview",
+  "description": "Unity Editor OpenXR streaming helper and diagnostics toolkit for PICO 4 / PICO 4 Ultra via PICO Developer Center (PDC) on Windows. Includes one-click OpenXR configuration, live diagnostics, stream health watchdog, audio routing, runtime override, hand pinch/grasp fallback, and native PICO streaming controller profiles.",
+  "unity": "2022.3",
+  "documentationUrl": "https://github.com/KasuganoSorakog/PicoOpenXRPreview",
+  "changelogUrl": "https://github.com/KasuganoSorakog/PicoOpenXRPreview/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/KasuganoSorakog/PicoOpenXRPreview/blob/main/LICENSE",
+  "dependencies": {
+    "com.unity.inputsystem": "1.7.0",
+    "com.unity.xr.management": "4.4.0",
+    "com.unity.xr.openxr": "1.10.0",
+    "com.unity.xr.hands": "1.5.0"
+  },
+  "keywords": [
+    "unity",
+    "pico",
+    "openxr",
+    "vr",
+    "xr",
+    "streaming",
+    "preview",
+    "pdc"
+  ],
+  "author": {
+    "name": "Sora",
+    "url": "https://github.com/KasuganoSorakog/PicoOpenXRPreview"
+  }
+}

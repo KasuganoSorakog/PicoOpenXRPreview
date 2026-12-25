@@ -1,0 +1,21 @@
+{
+    "name": "SoraTools.PicoOpenXRPreview.Editor.Tests",
+    "rootNamespace": "SoraTools.PicoOpenXRPreview.Editor.Tests",
+    "references": [
+        "SoraTools.PicoOpenXRPreview.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false,
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
+}
